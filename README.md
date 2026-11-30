@@ -45,11 +45,14 @@ codex plugin add barrydobson-skills@barrydobson
 | [leaving-pr-comments](skills/leaving-pr-comments/) | Rules for leaving comments on GitHub. |
 | [writing-skills](skills/writing-skills/) | Writes and reviews skills against Anthropic best practice, with a findings table and a fix per issue. |
 | [be-ambitious](skills/be-ambitious/) | `/be-ambitious` makes a task or prompt more ambitious. |
-| [technical-docs](skills/technical-docs/) | `/technical-docs` writes reader-facing prose in Google developer documentation style, through the `technical-writer` agent. |
+| [technical-writing](skills/technical-writing/) | `/technical-writing` writes and reviews docs, RFCs, readmes, PR descriptions and commit messages to a layered standard: Diátaxis, Google developer style, Simplified Technical English and Global English. |
 | [theme-factory](skills/theme-factory/) | Applies a colour and font theme to visual output, including my Voltaic dark and light themes. |
 | [correct](skills/correct/) | `/correct` finds mistakes agents repeat in a repo and makes each one impossible. |
 | [blast-radius](skills/blast-radius/) | `/blast-radius` finds what a change could break outside the diff, and proves the fact it is safe because of. |
 | [unslop](skills/unslop/) | `/unslop` cuts AI tells from any writing. |
+| [bro](skills/bro/) | `/bro` restates the last message in plain language, with no jargon. |
+| [create-verification-skill](skills/create-verification-skill/) | `/create-verification-skill` generates a project-local skill that drives the app the way a user does and captures evidence. |
+| [maintain-verification-skill](skills/maintain-verification-skill/) | `/maintain-verification-skill` checks a verification skill's feature map against the source and the live app, then opens one PR of proven fixes. |
 | [codex-review](skills/codex-review/) | Reviews a working-tree change with GPT Sol in a loop until it approves, through a route the user can watch or a native subagent. |
 | [orc](skills/orc/) | `/orc` takes one ticket to a Codex-reviewed PR through `hc` agents, and `/orc --finish` closes it after merge. Needs herdr-core, `claude`, `codex` and `gh`. |
 | [flow](skills/flow/) | `/flow` takes the ticket linked to an Orca workspace to a Codex-reviewed PR through Orca orchestration workers, and `/flow --finish` closes it after merge. Needs Orca, `claude`, `codex` and `gh`. |
