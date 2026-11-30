@@ -1,6 +1,10 @@
 ---
 name: create-verification-skill
-description: "Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, \"make a control skill for this repo\", \"make a driver skill for this repo\", or when a project has no scripted way to prove UI/CLI/service behavior."
+description: 'Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, "make a control skill for this repo", "make a driver skill for this repo", or when a project has no scripted way to prove UI/CLI/service behavior.'
+disable-model-invocation: true
+metadata:
+  source: https://github.com/michael-denyer/pstack-claude/tree/c0f0cfa464c51b86d614f9a6a1e371231ffad0bd/plugins/pstack/skills/create-verification-skill
+  upstream_sha: c0f0cfa464c51b86d614f9a6a1e371231ffad0bd
 ---
 
 # Create a verification skill
